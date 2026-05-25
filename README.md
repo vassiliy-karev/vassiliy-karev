@@ -4,7 +4,7 @@ Senior Data Analyst / Data Lead
 Moscow, Russia · jack0karev@gmail.com · [LinkedIn](https://www.linkedin.com/in/vassiliy-karev-5b9ab6215/) · [GitHub](https://github.com/vassiliy-karev)
 
 ## Summary
-Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banking, specializing in building analytical infrastructure for decision-making and developing high-performing Data Analytics and Data Science teams. Expert in Python, SQL, Airflow, and BI tools, with a strong track record of designing self-service analytics, scalable reporting systems, and AI-ready data foundations. I turn complex data into actionable insights—helping product, business, and leadership teams make faster, data-driven decisions that improve operational efficiency, product performance, and time to insight.
+Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banking, specializing in analytical infrastructure, self-service BI, and data team leadership. Expert in Python, SQL, Airflow, and BI tools, with a strong track record of building scalable reporting systems, product metrics frameworks, and AI-ready data foundations. I turn complex data into business impact—helping teams make faster decisions, improve performance, and reduce time to insight.
 
 ## Experience
 
