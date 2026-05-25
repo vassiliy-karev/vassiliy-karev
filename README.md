@@ -1,67 +1,27 @@
-# Hi, I'm Vassiliy 👋
+# Vassiliy Karev
+Senior Data Analyst / Data Lead
 
-I'm a BI / Data Analytics professional focused on building clear, scalable and business-oriented analytics solutions.
+Moscow, Russia · jack0karev@gmail.com · [LinkedIn](https://www.linkedin.com/in/vassiliy-karev-5b9ab6215/) · [GitHub](https://github.com/vassiliy-karev)
 
-I work at the intersection of **BI analytics, product analytics, data visualization, UX design and AI-powered analytics tools**.
+## Summary
+Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banking, specializing in building analytical infrastructure for decision-making and developing high-performing Data Analytics and Data Science teams. Expert in Python, SQL, Airflow, and BI tools, with a strong track record of designing self-service analytics, scalable reporting systems, and AI-ready data foundations. I turn complex data into actionable insights—helping product, business, and leadership teams make faster, data-driven decisions that improve operational efficiency, product performance, and time to insight.
 
-## What I do
+## Experience
 
-- Build BI reporting systems and analytical dashboards
-- Design self-service analytics experiences for business users
-- Work with product and business metrics
-- Create data models, dashboards and reporting standards
-- Explore AI-assisted analytics, text-to-SQL and next-generation BI tools
+### Raiffeisen Bank — Data Lead                                                                                 
+2026 — Present
+- Bullet 1
+- Bullet 2
 
-## Areas of interest
+### Raiffeisen Bank — Data Lead                                                                                 
+2026 — Present
+- Bullet 1
+- Bullet 2
 
-- Business Intelligence
-- Product Analytics
-- Data Visualization
-- Self-service BI
-- AI agents for analytics
-- Text-to-SQL
-- UX for analytical products
-- FinTech and banking analytics
 
-## Tech stack
+## Skills
+**Technical:** Python, SQL
 
-**BI & Visualization**  
-Power BI, Tableau, DataLens, Superset
+**Other:** Jira, Confluence, Figma
 
-**Data & Analytics**  
-SQL, Python, ClickHouse, PostgreSQL
-
-**Product & UX**  
-Figma, Dashboard Design, UX Research, Information Architecture
-
-**AI & Data Tools**  
-LLMs, Text-to-SQL, Wren AI, Vanna AI, AI analytics assistants
-
-## Current focus
-
-I'm currently exploring how AI can reduce the time between a business question and a reliable data insight.
-
-In particular, I'm interested in:
-
-- AI-powered BI interfaces
-- Semantic layers and metrics stores
-- Conversational analytics
-- Better dashboard UX
-- Faster Time to Insight
-
-## Featured projects
-
-Coming soon.
-
-Planned projects:
-
-- AI-powered BI assistant
-- Product analytics dashboard
-- Power BI reporting system guidelines
-- Data visualization portfolio
-- Text-to-SQL prototype with ClickHouse
-
-## Connect with me
-
-- LinkedIn: [Vassiliy Karev](https://www.linkedin.com/in/vassiliy-karev-5b9ab6215/)
-- GitHub: [vassiliy-karev](https://github.com/vassiliy-karev)
+**Languages:** English(B2), Russian(native)
