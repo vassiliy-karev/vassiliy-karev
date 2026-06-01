@@ -9,14 +9,17 @@ Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banki
 ## Experience
 
 ### Raiffeisen Bank — Data Lead                                                                                 
-2026 — Present
+Jan 2026 — Present
+- Bullet 1
+- Bullet 2    
+
+### Raiffeisen Bank — BI Analyst / BI Analytics Lead                                                                          
+Aug 2023 — Dec 2025
 - Bullet 1
 - Bullet 2
 
-### Raiffeisen Bank — Data Lead                                                                                 
-2026 — Present
-- Bullet 1
-- Bullet 2
+### Raiffeisen Bank — Intern Data Analyst / Middle Data Analyst
+Aug 2021 — Jul 2023
 
 
 ## Skills
