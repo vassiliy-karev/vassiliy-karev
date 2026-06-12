@@ -51,8 +51,7 @@ Designed and led an "AI-ready Data" initiative across the Trade Finance product 
 **Where I'd take it next.** A formal evaluation methodology for Text-to-SQL answer quality (golden question sets, accuracy benchmarks against certified assets); feedback loops from failed AI queries back into context-layer improvements; automated freshness and quality SLAs surfaced in the context layer; and extending the framework beyond Trade Finance as a bank-wide pattern for AI-ready data domains.
 
 </details>
-- 
-- Bullet 2    
+ 
 
 ### Raiffeisen Bank — BI Analyst / BI Analytics Lead                                                                          
 Aug 2023 — Dec 2025
