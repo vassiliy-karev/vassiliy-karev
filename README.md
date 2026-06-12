@@ -10,6 +10,27 @@ Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banki
 
 ### Raiffeisen Bank — Data Lead                                                                                 
 Jan 2026 — Present
+
+<details>
+<summary>
+Led a 7-person cross-functional data team across analytics, ML engineering, and backend development in Trade Finance, designing an ownership-based operating model where analysts own business domains, ML engineers own project lifecycles, and engineering owns productionization — shifting the team from task execution to domain ownership across sales analytics, ML initiatives, and production integration.
+</summary>
+
+**The problem.** A mixed team — 2 data analysts, 3 ML engineers, and 1 senior backend developer, spanning intern to senior level — was at risk of operating in a classic task-execution mode: business requests came in, I translated them into tasks, and people executed. That model does not scale: the lead becomes the bottleneck for context and prioritization, individual contributors do not grow into ownership, and the business receives reports and models instead of owned, evolving capabilities.
+
+**What I designed.** An operating model built on one principle: every person should own something larger than their tasks, scoped to their maturity.
+
+* Domain ownership for analysts. I made the middle analyst responsible for Sales Analytics — not as a report queue, but as a business-facing domain. He shapes the roadmap, identifies reusable analytics products, and proactively proposes improvements. My role shifted from assigning his work to coaching his strategy.
+* Lifecycle ownership for ML engineers. With the junior ML engineer, the growth focus is delivery maturity: how to structure a project, define requirements, communicate with stakeholders, and build relationships with business customers — growing from model-builder to someone who can run an ML initiative end-to-end.
+* Process ownership for engineering. The senior backend developer owns how ML solutions reach production: deployment approach, image builds, rollout, integration patterns, and technical implementation. I keep his autonomy high and focus our interaction on strategic alignment and prioritization, not implementation.
+* My role. Direction, prioritization, and translation of business needs into analytical, ML, and engineering priorities — with deliberately different leadership per person: strategy coaching for the domain owner, delivery mentoring for the junior, and alignment-only interaction with the senior engineer.
+
+**The output/result.** A team where context and initiative no longer route only through the lead: analysts bring roadmaps instead of waiting for tasks, ML projects are driven by engineers from requirements to stakeholder communication, and productionization runs as an autonomous engineering process aligned with product priorities. Ownership expanded across 3 core workstreams: sales analytics, ML initiatives, and production integration.
+
+**Where I’d take it next.** Formalizing the growth path from task executor → project owner → domain owner as an explicit team framework; pairing interns with domain owners for structured apprenticeship; and extending domain ownership to cover the full Trade Finance analytics map so every business area has a named owner.
+
+</details>
+
 <details>
 <summary>
 Designed the analytical concept for a client–product propensity scoring framework covering an active base of 1,000+ corporate clients across the Trade Finance portfolio (guarantees, letters of credit), enabling data-driven sales prioritization that doubled new-to-product client acquisition from ~200 to ~400 per year.
