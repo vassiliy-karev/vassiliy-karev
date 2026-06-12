@@ -10,7 +10,7 @@ Data Lead / Senior Data Analyst with 5+ years of experience in fintech and banki
 
 ### Raiffeisen Bank — Data Lead                                                                                 
 Jan 2026 — Present
-- Bullet 1
+- Designed the analytical concept for a client–product propensity scoring framework covering an active base of 1,000+ corporate clients across the Trade Finance portfolio (guarantees, letters of credit), enabling data-driven sales prioritization that doubled new-to-product client acquisition from ~200 to ~400 per year.
 - Bullet 2    
 
 ### Raiffeisen Bank — BI Analyst / BI Analytics Lead                                                                          
